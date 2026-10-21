@@ -1,0 +1,13 @@
+[build]
+  command = "pnpm build"
+  publish = "out"
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/:slug.html"
+  to = "/:slug"
+  status = 301
